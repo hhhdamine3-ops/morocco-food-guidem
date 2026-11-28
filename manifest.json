@@ -1,0 +1,24 @@
+{
+  "name": "دليل مطاعم المغرب",
+  "short_name": "مطاعم المغرب",
+  "description": "مطاعم ومقاهي كل مدن المغرب مع صور حقيقية والخريطة وأوقات الصلاة وزر الطوارئ.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "lang": "ar",
+  "dir": "rtl",
+  "background_color": "#e9f3ff",
+  "theme_color": "#e9f3ff",
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "assets/icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ],
+  "shortcuts": [
+    { "name": "الطوارئ", "url": "./index.html#emergency" },
+    { "name": "أوقات الصلاة", "url": "./index.html#prayer" },
+    { "name": "الخريطة", "url": "./index.html#map" }
+  ]
+}
